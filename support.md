@@ -4,7 +4,7 @@ Local Model Runner (on the Home Screen: Model Runner) runs open AI models on you
 
 ## Get help
 
-Write to [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com). Say which iPhone you have, which model you ran, and what happened.
+Write to [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com). Say which iPhone you have, which model you ran, and what happened. Whatever you write about, please leave out anything sensitive: personal details, private photos, or the text of private chats. A description of what happened is enough.
 
 ## Report a problem
 

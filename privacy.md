@@ -80,6 +80,10 @@ The app isn't directed at children, and it collects no data from anyone.
 
 Each model is made and published by its own author. The model's page in the app shows its licence when one is stated, for the model or for the model it was made from, and says so when none is: then check the model's README or ask its author. Models can be wrong, and can produce text or pictures you don't expect.
 
+## This website
+
+This policy and the support page are on a website hosted by GitHub Pages, a service of GitHub, Inc. The app's links to these pages open them in your browser. When you visit a page, GitHub logs and stores your IP address for security purposes, as its documentation says; [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) describes what GitHub does with it. The pages run no scripts and have no analytics and no ads, and the developer isn't told who visits them.
+
 ## Changes
 
 If this policy changes, the new text is published on this page with a new date.
