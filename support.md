@@ -6,14 +6,12 @@ Local Model Runner (on the Home Screen: Model Runner) runs open AI models on you
 
 Write to [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com). Say which iPhone you have, which model you ran, and what happened.
 
-You can also [open an issue on GitHub](https://github.com/rafjasn/model-runner/issues). Issues are public, so please don't put anything private in one.
-
 ## Report a problem
 
-Write to the same address, [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com), or [open an issue on GitHub](https://github.com/rafjasn/model-runner/issues).
+Write to the same address, [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com).
 
 - **A model that shouldn't be offered.** The app's lists leave out models whose name or Hugging Face tag marks them as uncensored or adult, and the app won't install a model that Hugging Face marks "Not For All Audiences" if it writes, draws or speaks. If a listed model belongs with those, name it.
-- **Something a model wrote or drew.** Say which model it was and what you asked, and describe the result in a few words. There is no need to send the result itself, and issues are public. Every picture a model draws is checked on the phone before it shows, and one that looks explicit is held back; if one got through, say so.
+- **Something a model wrote or drew.** Say which model it was and what you asked, and describe the result in a few words. There is no need to send the result itself. Every picture a model draws is checked on the phone before it shows, and one that looks explicit is held back; if one got through, say so.
 - **A fault in the app.** Say which iPhone you have, what you did, and what happened.
 
 You can also report a model where it is hosted: on its page on Hugging Face, the menu at the top right has "Report the repository" (it needs a Hugging Face account). That opens a public discussion with its authors and with Hugging Face.

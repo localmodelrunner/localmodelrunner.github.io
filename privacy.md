@@ -72,8 +72,6 @@ From the app, nothing. There is no account and no server, so there is nothing to
 
 If you write to the developer by email, the developer receives your email address and what you wrote. They are used to answer you and for nothing else. The messages stay in the developer's mailbox, which Google provides (Gmail). To have yours deleted, ask at the same address.
 
-If you open an issue on GitHub instead, what you write is public, and GitHub keeps it.
-
 ## Children
 
 The app isn't directed at children, and it collects no data from anyone.
@@ -88,6 +86,6 @@ If this policy changes, the new text is published on this page with a new date.
 
 ## Contact
 
-Questions about this policy: write to [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com), or [open an issue](https://github.com/rafjasn/model-runner/issues) on the app's GitHub page.
+Questions about this policy: write to [localmodelrunner@gmail.com](mailto:localmodelrunner@gmail.com).
 
 Local Model Runner is not made by or affiliated with Hugging Face.
