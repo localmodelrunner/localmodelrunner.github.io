@@ -1,0 +1,5 @@
+# The settings of the app's site, https://localmodelrunner.github.io (docs/phase24_plan.md, decisions
+# (i) and (dd)). `npm run release -- site <folder>` copies this file with index.md, support.md and
+# privacy.md into the site's repository. Nothing else of docs/ goes there.
+title: Local Model Runner
+description: Runs open AI models on your iPhone
