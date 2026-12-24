@@ -19,7 +19,7 @@ You can also report a model where it is hosted: on its page on Hugging Face, the
 ## Common questions
 
 **Does it need the internet?**
-Only to find and download a model. Once a model is on the phone, it runs offline, in airplane mode too.
+To find and download models, and to buy or restore Pro. Once a model is on the phone, it runs offline, in airplane mode too. The [privacy policy](privacy) lists everything the app goes online for.
 
 **Why won't a model download or run on my iPhone?**
 Models need memory, and older iPhones have less of it. A model's page says whether it fits this phone before you download it. Discover lists what your phone can do and suggests a model for each thing. If a model stops while it runs, try a smaller one.
@@ -49,6 +49,6 @@ Refunds are Apple's to give: [reportaproblem.apple.com](https://reportaproblem.a
 
 ## Models and licences
 
-Models come from the Hugging Face Hub and are made by their own authors. Each has its own licence, shown on its page in the app before you download it. Questions about a model are best put to its author, on the model's page on huggingface.co.
+Models come from the Hugging Face Hub and are made by their own authors. A model's page in the app shows its licence before you download it, when one is stated for the model or for the model it was made from. When none is stated, the page says so: check the model's README or ask its author before you use it. For a file you download from a link of your own, check the licence where you found it. Questions about a model are best put to its author, on the model's page on huggingface.co.
 
 Local Model Runner is not made by or affiliated with Hugging Face.

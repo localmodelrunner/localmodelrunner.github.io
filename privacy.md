@@ -9,7 +9,7 @@ Last changed: 24 December 2026.
 - The app has no account, no analytics, no ads and no server of its own.
 - The developer receives nothing from the app: no text, no photos, no recordings, no identifiers, no usage figures.
 - Models run on the phone. What you give them, and what they make, stays on the phone.
-- The app goes online for two things only: to find and download models, and to the App Store if you buy Pro.
+- The app goes online to find and download models, to show a model's page and its README, and to ask the App Store about Pro: its price, whether you have bought it, and the purchase itself. A model you have downloaded runs with no connection.
 
 ## What stays on the phone
 
@@ -58,9 +58,9 @@ A model's README is shown as its author wrote it. If the author put pictures in 
 
 You can give the app the address of a model file on another website, such as GitHub. The app then downloads the file from that website, and from any address it sends the app on to. That website sees your IP address, the file asked for, and the app's name and version, and nothing else from the app.
 
-### Buying Pro: the App Store
+### Pro: the App Store
 
-Pro is bought through Apple's in-app purchase. The purchase is between you and Apple, with your Apple Account, under [Apple's privacy policy](https://www.apple.com/legal/privacy/). The app learns only whether Pro has been bought. Your name, email address and payment details don't reach the app or the developer.
+When the app starts, and when you come back to it, it asks iOS for Pro's price and whether Pro has been bought, and iOS gets both from the App Store. Pro itself is bought through Apple's in-app purchase: the purchase is between you and Apple, with your Apple Account. What Apple receives is covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/). The app learns only the price and whether Pro has been bought. Your name, email address and payment details don't reach the app or the developer.
 
 ### Crash reports, if you share them with developers
 
@@ -78,7 +78,7 @@ The app isn't directed at children, and it collects no data from anyone.
 
 ## Models are other people's work
 
-Each model is made and published by its own author under its own licence, shown on the model's page in the app. Models can be wrong, and can produce text or pictures you don't expect.
+Each model is made and published by its own author. The model's page in the app shows its licence when one is stated, for the model or for the model it was made from, and says so when none is: then check the model's README or ask its author. Models can be wrong, and can produce text or pictures you don't expect.
 
 ## Changes
 
